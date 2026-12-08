@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spareseforge" # e.g., `sparseforge`  
+version = "0.1.0" # e.g., `0.1.0`
+description = "A package for comparing performance of sparse and dense matrix operations."
+authors = [
+    { name = "Ellen", email = "emcmorrow@tudelft.nl" }]
+
+dependencies = ["numpy>=1.0", "pandas>=1.0", "matplotlib==3.0.2", "scipy.sparse>=1.0", "os>=1.0","urllib.request>=1.0"]
